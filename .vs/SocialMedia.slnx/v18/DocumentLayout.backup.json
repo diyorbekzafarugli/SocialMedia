@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\persistence\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\persistence\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\auth\\bcryptpasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\auth\\bcryptpasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC34F60C-4A84-EAA1-5306-246A81F71676}|SocialMedia.Application\\SocialMedia.Application.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.application\\interfaces\\authinterfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC34F60C-4A84-EAA1-5306-246A81F71676}|SocialMedia.Application\\SocialMedia.Application.csproj|solutionrelative:socialmedia.application\\interfaces\\authinterfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC34F60C-4A84-EAA1-5306-246A81F71676}|SocialMedia.Application\\SocialMedia.Application.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC34F60C-4A84-EAA1-5306-246A81F71676}|SocialMedia.Application\\SocialMedia.Application.csproj|solutionrelative:socialmedia.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC34F60C-4A84-EAA1-5306-246A81F71676}|SocialMedia.Application\\SocialMedia.Application.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.application\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC34F60C-4A84-EAA1-5306-246A81F71676}|SocialMedia.Application\\SocialMedia.Application.csproj|solutionrelative:socialmedia.application\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B39CE166-410A-74B1-7F73-7D1E8481CA41}|SocialMedia.Domain\\SocialMedia.Domain.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B39CE166-410A-74B1-7F73-7D1E8481CA41}|SocialMedia.Domain\\SocialMedia.Domain.csproj|solutionrelative:socialmedia.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B39CE166-410A-74B1-7F73-7D1E8481CA41}|SocialMedia.Domain\\SocialMedia.Domain.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B39CE166-410A-74B1-7F73-7D1E8481CA41}|SocialMedia.Domain\\SocialMedia.Domain.csproj|solutionrelative:socialmedia.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B39CE166-410A-74B1-7F73-7D1E8481CA41}|SocialMedia.Domain\\SocialMedia.Domain.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B39CE166-410A-74B1-7F73-7D1E8481CA41}|SocialMedia.Domain\\SocialMedia.Domain.csproj|solutionrelative:socialmedia.domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\migrations\\20260224045055_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\migrations\\20260224045055_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\migrations\\20260224045055_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\migrations\\20260224045055_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\auth\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\auth\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.infrastructure\\auth\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E8FC0D-B3CB-C9BF-1FDE-B0B7B0A7000D}|SocialMedia.Infrastructure\\SocialMedia.Infrastructure.csproj|solutionrelative:socialmedia.infrastructure\\auth\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DE5FD1-E331-7142-A93A-F6E553560140}|SocialMedia.Api\\SocialMedia.Api.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DE5FD1-E331-7142-A93A-F6E553560140}|SocialMedia.Api\\SocialMedia.Api.csproj|solutionrelative:socialmedia.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DE5FD1-E331-7142-A93A-F6E553560140}|SocialMedia.Api\\SocialMedia.Api.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.api\\controllers\\mecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DE5FD1-E331-7142-A93A-F6E553560140}|SocialMedia.Api\\SocialMedia.Api.csproj|solutionrelative:socialmedia.api\\controllers\\mecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DE5FD1-E331-7142-A93A-F6E553560140}|SocialMedia.Api\\SocialMedia.Api.csproj|d:\\@\\diyorbek\\coding\\dotnet\\socialmedia\\socialmedia.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DE5FD1-E331-7142-A93A-F6E553560140}|SocialMedia.Api\\SocialMedia.Api.csproj|solutionrelative:socialmedia.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Api\\Program.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Api\\Program.cs",
+              "RelativeToolTip": "SocialMedia.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T04:15:47.745Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Auth\\AuthService.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\AuthService.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Auth\\AuthService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:57:59.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:10:42.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T04:42:23.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Domain\\Entities\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Domain\\Entities\\RefreshToken.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Domain\\Entities\\RefreshToken.cs",
+              "RelativeToolTip": "SocialMedia.Domain\\Entities\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:03:22.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "SocialMedia.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:02:11.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Domain\\Enums\\UserRole.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "SocialMedia.Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:01:22.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Application\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Application\\Common\\Result.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Application\\Common\\Result.cs",
+              "RelativeToolTip": "SocialMedia.Application\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:04:55.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Application\\Dtos\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Application\\Dtos\\AuthDtos.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Application\\Dtos\\AuthDtos.cs",
+              "RelativeToolTip": "SocialMedia.Application\\Dtos\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:05:53.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthInterfaces.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Application\\Interfaces\\AuthInterfaces.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Application\\Interfaces\\AuthInterfaces.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Application\\Interfaces\\AuthInterfaces.cs",
+              "RelativeToolTip": "SocialMedia.Application\\Interfaces\\AuthInterfaces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:07:12.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BcryptPasswordHasher.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\BcryptPasswordHasher.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Auth\\BcryptPasswordHasher.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\BcryptPasswordHasher.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Auth\\BcryptPasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:29:48.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260224045055_InitialCreate.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAQwE0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T07:15:59.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260224045055_InitialCreate.Designer.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.Designer.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.Designer.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Migrations\\20260224045055_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T09:54:08.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAywA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T09:54:39.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\TokenService.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Auth\\TokenService.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\TokenService.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Auth\\TokenService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:35:09.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Infrastructure\\Auth\\JwtOptions.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Infrastructure\\Auth\\JwtOptions.cs",
+              "RelativeToolTip": "SocialMedia.Infrastructure\\Auth\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:26:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SocialMedia.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T04:18:22.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MeController.cs",
+              "DocumentMoniker": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Api\\Controllers\\MeController.cs",
+              "RelativeDocumentMoniker": "SocialMedia.Api\\Controllers\\MeController.cs",
+              "ToolTip": "D:\\@\\Diyorbek\\Coding\\DotNet\\SocialMedia\\SocialMedia.Api\\Controllers\\MeController.cs",
+              "RelativeToolTip": "SocialMedia.Api\\Controllers\\MeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA6wB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:46:27.782Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

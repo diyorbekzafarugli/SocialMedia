@@ -1,0 +1,11 @@
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\bin\Debug\net10.0\SocialMedia.Domain.deps.json
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\bin\Debug\net10.0\SocialMedia.Domain.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\bin\Debug\net10.0\SocialMedia.Domain.pdb
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\SocialMedia.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\SocialMedia.Domain.AssemblyInfoInputs.cache
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\SocialMedia.Domain.AssemblyInfo.cs
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\SocialMedia.Domain.csproj.CoreCompileInputs.cache
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\SocialMedia.Domain.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\refint\SocialMedia.Domain.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\SocialMedia.Domain.pdb
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Domain\obj\Debug\net10.0\ref\SocialMedia.Domain.dll

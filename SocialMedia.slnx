@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SocialMedia.Api/SocialMedia.Api.csproj" />
+  <Project Path="SocialMedia.Application/SocialMedia.Application.csproj" />
+  <Project Path="SocialMedia.Domain/SocialMedia.Domain.csproj" />
+  <Project Path="SocialMedia.Infrastructure/SocialMedia.Infrastructure.csproj" />
+</Solution>

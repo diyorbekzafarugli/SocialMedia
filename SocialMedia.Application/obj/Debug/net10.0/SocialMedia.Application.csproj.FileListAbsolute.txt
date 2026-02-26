@@ -1,0 +1,15 @@
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\bin\Debug\net10.0\SocialMedia.Application.deps.json
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\bin\Debug\net10.0\SocialMedia.Application.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\bin\Debug\net10.0\SocialMedia.Application.pdb
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\bin\Debug\net10.0\SocialMedia.Domain.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\bin\Debug\net10.0\SocialMedia.Domain.pdb
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.csproj.AssemblyReference.cache
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.AssemblyInfoInputs.cache
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.AssemblyInfo.cs
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.csproj.CoreCompileInputs.cache
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMe.92392C20.Up2Date
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\refint\SocialMedia.Application.dll
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\SocialMedia.Application.pdb
+D:\@\Diyorbek\Coding\DotNet\SocialMedia\SocialMedia.Application\obj\Debug\net10.0\ref\SocialMedia.Application.dll
